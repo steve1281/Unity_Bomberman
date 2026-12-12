@@ -478,6 +478,10 @@ MonoBehaviour:
   inputDown: 33
   inputLeft: 15
   inputRight: 18
+  spriteRendererUp: {fileID: 1157521669}
+  spriteRendererDown: {fileID: 1355497357}
+  spriteRendererLeft: {fileID: 1366533421}
+  spriteRendererRight: {fileID: 1771575367}
 --- !u!1 &1157521666
 GameObject:
   m_ObjectHideFlags: 0
@@ -488,6 +492,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1157521667}
   - component: {fileID: 1157521668}
+  - component: {fileID: 1157521669}
   m_Layer: 0
   m_Name: Up
   m_TagString: Untagged
@@ -570,6 +575,27 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!114 &1157521669
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1157521666}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9bdf7d9fb65a8ec4a9e52f939d84e006, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BomberMan.AnimatedSpriteRenderer
+  animationTime: 0.16666667
+  animationSprites:
+  - {fileID: -7679691229697230091, guid: c1da92fa20dc66b42a24cfbd84eaa835, type: 3}
+  - {fileID: -4838763863378666313, guid: c1da92fa20dc66b42a24cfbd84eaa835, type: 3}
+  - {fileID: 5742505401775786626, guid: c1da92fa20dc66b42a24cfbd84eaa835, type: 3}
+  - {fileID: -2236306000557871359, guid: c1da92fa20dc66b42a24cfbd84eaa835, type: 3}
+  idleSprite: {fileID: -7679691229697230091, guid: c1da92fa20dc66b42a24cfbd84eaa835, type: 3}
+  loop: 1
+  idle: 1
 --- !u!1 &1355497354
 GameObject:
   m_ObjectHideFlags: 0
@@ -580,6 +606,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1355497355}
   - component: {fileID: 1355497356}
+  - component: {fileID: 1355497357}
   m_Layer: 0
   m_Name: Down
   m_TagString: Untagged
@@ -662,6 +689,27 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!114 &1355497357
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1355497354}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9bdf7d9fb65a8ec4a9e52f939d84e006, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BomberMan.AnimatedSpriteRenderer
+  animationTime: 0.16666667
+  animationSprites:
+  - {fileID: 457474356617978424, guid: c1da92fa20dc66b42a24cfbd84eaa835, type: 3}
+  - {fileID: -1955984481447874758, guid: c1da92fa20dc66b42a24cfbd84eaa835, type: 3}
+  - {fileID: -2311726692851788914, guid: c1da92fa20dc66b42a24cfbd84eaa835, type: 3}
+  - {fileID: 530038992663894971, guid: c1da92fa20dc66b42a24cfbd84eaa835, type: 3}
+  idleSprite: {fileID: 457474356617978424, guid: c1da92fa20dc66b42a24cfbd84eaa835, type: 3}
+  loop: 1
+  idle: 1
 --- !u!1 &1366533418
 GameObject:
   m_ObjectHideFlags: 0
@@ -672,6 +720,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1366533419}
   - component: {fileID: 1366533420}
+  - component: {fileID: 1366533421}
   m_Layer: 0
   m_Name: Left
   m_TagString: Untagged
@@ -754,6 +803,27 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!114 &1366533421
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1366533418}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9bdf7d9fb65a8ec4a9e52f939d84e006, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BomberMan.AnimatedSpriteRenderer
+  animationTime: 0.16666667
+  animationSprites:
+  - {fileID: 722247049, guid: c1da92fa20dc66b42a24cfbd84eaa835, type: 3}
+  - {fileID: -1981112980, guid: c1da92fa20dc66b42a24cfbd84eaa835, type: 3}
+  - {fileID: -463586566, guid: c1da92fa20dc66b42a24cfbd84eaa835, type: 3}
+  - {fileID: 779594818, guid: c1da92fa20dc66b42a24cfbd84eaa835, type: 3}
+  idleSprite: {fileID: 722247049, guid: c1da92fa20dc66b42a24cfbd84eaa835, type: 3}
+  loop: 1
+  idle: 1
 --- !u!1 &1582288624
 GameObject:
   m_ObjectHideFlags: 0
@@ -1827,6 +1897,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1771575365}
   - component: {fileID: 1771575366}
+  - component: {fileID: 1771575367}
   m_Layer: 0
   m_Name: Right
   m_TagString: Untagged
@@ -1909,6 +1980,27 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!114 &1771575367
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1771575364}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9bdf7d9fb65a8ec4a9e52f939d84e006, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BomberMan.AnimatedSpriteRenderer
+  animationTime: 0.16666667
+  animationSprites:
+  - {fileID: 988723679, guid: c1da92fa20dc66b42a24cfbd84eaa835, type: 3}
+  - {fileID: 1366282033, guid: c1da92fa20dc66b42a24cfbd84eaa835, type: 3}
+  - {fileID: 178076383, guid: c1da92fa20dc66b42a24cfbd84eaa835, type: 3}
+  - {fileID: 750297776, guid: c1da92fa20dc66b42a24cfbd84eaa835, type: 3}
+  idleSprite: {fileID: 988723679, guid: c1da92fa20dc66b42a24cfbd84eaa835, type: 3}
+  loop: 1
+  idle: 1
 --- !u!1 &1821292668
 GameObject:
   m_ObjectHideFlags: 0

@@ -15,9 +15,17 @@ namespace BomberMan
         [SerializeField] private Key inputLeft = Key.A;
         [SerializeField] private Key inputRight = Key.D;
 
+        [SerializeField] private AnimatedSpriteRenderer spriteRendererUp;
+        [SerializeField] private AnimatedSpriteRenderer spriteRendererDown;
+        [SerializeField] private AnimatedSpriteRenderer spriteRendererLeft;
+        [SerializeField] private AnimatedSpriteRenderer spriteRendererRight;
+        private AnimatedSpriteRenderer activeSpriteRenderer;
+
+
         private void Awake()
         {
             rigidbody = GetComponent<Rigidbody2D>();
+            activeSpriteRenderer = spriteRendererDown;
         }
         private void Update()
         {
@@ -26,19 +34,19 @@ namespace BomberMan
             // Replaces Input.GetKey(inputUp)
             if (Keyboard.current[inputUp].isPressed)
             {
-                SetDirection(Vector2.up);
+                SetDirection(Vector2.up, spriteRendererUp);
             } else if (Keyboard.current[inputDown].isPressed)
             {
-                SetDirection(Vector2.down);
+                SetDirection(Vector2.down, spriteRendererDown);
             } else if (Keyboard.current[inputLeft].isPressed)
             {
-                SetDirection(Vector2.left);
+                SetDirection(Vector2.left, spriteRendererLeft);
             } else if (Keyboard.current[inputRight].isPressed)
             {
-                SetDirection(Vector2.right);
+                SetDirection(Vector2.right, spriteRendererRight);
             } else
             {
-                SetDirection(Vector2.zero);
+                SetDirection(Vector2.zero, activeSpriteRenderer); // really? ok.
             }
         }
         private void FixedUpdate()
@@ -47,9 +55,19 @@ namespace BomberMan
             Vector2 translation = direction * speed * Time.fixedDeltaTime;
             rigidbody.MovePosition(position + translation);
         }
-        private void SetDirection(Vector2 newDirection)
+        private void SetDirection(Vector2 newDirection, AnimatedSpriteRenderer spriteRenderer)
         {
             direction = newDirection;
+
+            spriteRendererUp.enabled = spriteRendererUp == spriteRenderer;
+            spriteRendererDown.enabled = spriteRendererDown == spriteRenderer;
+            spriteRendererLeft.enabled = spriteRendererLeft == spriteRenderer;
+            spriteRendererRight.enabled = spriteRendererRight == spriteRenderer;
+
+            activeSpriteRenderer = spriteRenderer;
+            activeSpriteRenderer.idle = direction == Vector2.zero;
+
+
         }
     }
 }
