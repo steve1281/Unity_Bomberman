@@ -46,5 +46,12 @@ namespace BomberMan
 
             bombsRemaining++;
         }
+        private void OnTriggerExit2D(Collider2D other)
+        {
+            if (other.gameObject.layer == Layers.Bomb) 
+            {
+                other.isTrigger = false;
+            }
+        }
     }
 }
