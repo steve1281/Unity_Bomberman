@@ -13,6 +13,9 @@ namespace BomberMan
 
         // Custom Layers
         public static readonly int Player = LayerMask.NameToLayer("Player");
+        public static readonly int Stage = LayerMask.NameToLayer("Stage");
         public static readonly int Bomb = LayerMask.NameToLayer("Bomb");
+        public static readonly int Explosion = LayerMask.NameToLayer("Explosion");
+        public static readonly int Item = LayerMask.NameToLayer("Item");
     }
 }

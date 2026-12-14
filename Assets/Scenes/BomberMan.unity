@@ -498,7 +498,7 @@ MonoBehaviour:
   prefab: {fileID: 6222758125412414307, guid: 283dbb8120e917b4996b4e573cb1a633, type: 3}
   inputKey: 1
   bombFuseTime: 3
-  bombAmount: 1
+  bombAmount: 2
 --- !u!1 &1157521666
 GameObject:
   m_ObjectHideFlags: 0
