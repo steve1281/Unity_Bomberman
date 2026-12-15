@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 3967806493763685969}
   - component: {fileID: 6485240397330299268}
   - component: {fileID: 4724771209065970500}
-  m_Layer: 6
+  m_Layer: 7
   m_Name: Bomb
   m_TagString: Untagged
   m_Icon: {fileID: 0}

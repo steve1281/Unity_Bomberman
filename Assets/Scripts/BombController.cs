@@ -1,7 +1,7 @@
 using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
-using UnityEngine.Windows;
+using UnityEngine.Tilemaps;
 
 namespace BomberMan
 {
@@ -19,6 +19,10 @@ namespace BomberMan
         [SerializeField] private float explosionDuration = 1f;
         [SerializeField] private int explosionRadius = 1;
         [SerializeField] public LayerMask explosionLayerMask;
+
+        [Header("Destructible")]
+        [SerializeField] private Tilemap destructibleTiles;
+        [SerializeField] private Destructible destructiblePrefab;
 
 
         private void OnEnable()
@@ -75,6 +79,7 @@ namespace BomberMan
 
             if (Physics2D.OverlapBox(position, Vector2.one / 2f, 0f, explosionLayerMask ))
             {
+                ClearDestructible(position);
                 return;
             }
 
@@ -88,12 +93,23 @@ namespace BomberMan
 
         }
 
+        private void ClearDestructible(Vector2 position)
+        {
+            Vector3Int cell = destructibleTiles.WorldToCell(position);
+            TileBase tile = destructibleTiles.GetTile(cell);
+            if (tile == null) return;
+
+            Instantiate(destructiblePrefab, position, Quaternion.identity);
+            destructibleTiles.SetTile(cell, null); 
+        }
         private void OnTriggerExit2D(Collider2D other)
         {
+            Debug.Log($"BombController::OnTrigger2DExit2D called, with {other.gameObject.layer}");
             if (other.gameObject.layer == Layers.Bomb) 
             {
                 other.isTrigger = false;
             }
         }
+
     }
 }
