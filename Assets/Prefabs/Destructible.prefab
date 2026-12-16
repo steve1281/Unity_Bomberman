@@ -177,3 +177,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7430bf086a444864495d5dbbdb3de621, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  destructionTime: 1
+  spawnChance: 0.2
+  spawnableItems:
+  - {fileID: 3780363849238496067, guid: a817d2f4771e987478be10893d1c9128, type: 3}
+  - {fileID: 5206565768025966469, guid: 1b12a3a8cbe2aa84198e3f4648afadd9, type: 3}
+  - {fileID: 6279809647530150984, guid: 8ccc819dc9f02db4a89fc9aff41d7e1c, type: 3}

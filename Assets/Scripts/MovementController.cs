@@ -69,5 +69,12 @@ namespace BomberMan
 
 
         }
+
+        public void IncrementSpeed(float speed)
+        {
+            this.speed += speed;
+        }
+
+
     }
 }

@@ -110,6 +110,14 @@ namespace BomberMan
                 other.isTrigger = false;
             }
         }
-
+        public void IncrementBombs(int bombs)
+        {
+            this.bombAmount += bombs;
+            this.bombsRemaining += bombs;
+        }
+        public void IncrementBlastRadius(int radius)
+        {
+            this.explosionRadius += radius;
+        }
     }
 }
