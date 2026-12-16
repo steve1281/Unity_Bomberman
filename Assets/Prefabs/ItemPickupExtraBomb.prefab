@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 6167933934695058341}
   - component: {fileID: 1435975632043410110}
   - component: {fileID: 4369390245162404821}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: ItemPickupExtraBomb
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -152,3 +152,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 04d9f272bdea6dd429aaa4f16e4f3f35, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  type: 0

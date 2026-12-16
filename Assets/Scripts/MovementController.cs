@@ -1,5 +1,7 @@
+using BomberMan;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using System.Collections;
 
 namespace BomberMan
 {
@@ -19,6 +21,7 @@ namespace BomberMan
         [SerializeField] private AnimatedSpriteRenderer spriteRendererDown;
         [SerializeField] private AnimatedSpriteRenderer spriteRendererLeft;
         [SerializeField] private AnimatedSpriteRenderer spriteRendererRight;
+        [SerializeField] private AnimatedSpriteRenderer spriteRendererDeath;
         private AnimatedSpriteRenderer activeSpriteRenderer;
 
 
@@ -35,16 +38,20 @@ namespace BomberMan
             if (Keyboard.current[inputUp].isPressed)
             {
                 SetDirection(Vector2.up, spriteRendererUp);
-            } else if (Keyboard.current[inputDown].isPressed)
+            }
+            else if (Keyboard.current[inputDown].isPressed)
             {
                 SetDirection(Vector2.down, spriteRendererDown);
-            } else if (Keyboard.current[inputLeft].isPressed)
+            }
+            else if (Keyboard.current[inputLeft].isPressed)
             {
                 SetDirection(Vector2.left, spriteRendererLeft);
-            } else if (Keyboard.current[inputRight].isPressed)
+            }
+            else if (Keyboard.current[inputRight].isPressed)
             {
                 SetDirection(Vector2.right, spriteRendererRight);
-            } else
+            }
+            else
             {
                 SetDirection(Vector2.zero, activeSpriteRenderer); // really? ok.
             }
@@ -75,6 +82,31 @@ namespace BomberMan
             this.speed += speed;
         }
 
+        private void OnTriggerEnter2D(Collider2D other)
+        {
+            Debug.Log($"MovementController::OnTriggerEnter2D called with {other.tag} {other.gameObject.layer}");
+            if (other.gameObject.layer == Layers.Explosion)
+            {
+                Debug.Log("gleeeeep.");
+                StartCoroutine(DeathSequence());
+            }
 
+        }
+        private IEnumerator DeathSequence()
+        {
+            enabled = false;
+            GetComponent<BombController>().enabled = false;
+            spriteRendererUp.enabled = false;
+            spriteRendererDown.enabled = false;
+            spriteRendererLeft.enabled = false;
+            spriteRendererRight.enabled = false;
+
+            spriteRendererDeath.enabled = true;
+
+            yield return new WaitForSecondsRealtime(1.25f);
+            gameObject.SetActive(false);
+
+        }
     }
 }
+

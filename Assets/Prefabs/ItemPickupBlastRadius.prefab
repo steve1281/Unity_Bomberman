@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 455880741401320012}
   - component: {fileID: 4687507117670449180}
   - component: {fileID: 5511593080163162061}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: ItemPickupBlastRadius
   m_TagString: Untagged
   m_Icon: {fileID: 0}
