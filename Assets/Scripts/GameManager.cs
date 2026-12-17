@@ -1,6 +1,7 @@
 using UnityEngine;
 using Unity.Scripting.LifecycleManagement;
 using System.Collections;
+using UnityEngine.SceneManagement;
 
 namespace BomberMan
 {
@@ -30,7 +31,7 @@ namespace BomberMan
 
             foreach (GameObject player in players)
             {
-                if (player.activeSelf == true)
+                if (player != null && player.activeSelf == true)
                 {
                     aliveCount++;
                 }
@@ -45,7 +46,20 @@ namespace BomberMan
         private IEnumerator NewGame()
         {
             yield return new WaitForSecondsRealtime(3.0f);
-            Debug.Log("----==== NewGame ====----");
+            // reset score, etc here
+            LoadLevel(0);
+        }
+        private async void LoadLevel(int index)
+        {
+            //level = index;
+            Camera camera = Camera.main;
+            if (camera != null) // note: this will happen, in Preload
+            {
+                camera.cullingMask = 0;
+            }
+            await Awaitable.WaitForSecondsAsync(1f, destroyCancellationToken);
+            SceneManager.LoadScene(index);
+
         }
     }
 }
