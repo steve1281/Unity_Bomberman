@@ -105,6 +105,7 @@ namespace BomberMan
 
             yield return new WaitForSecondsRealtime(1.25f);
             gameObject.SetActive(false);
+            GameManager.Instance.CheckWinState();
 
         }
     }
