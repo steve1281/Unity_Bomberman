@@ -245,7 +245,6 @@ PS C:\Users\steve\unity_projects\BomberMan> git commit -m "initial commit"
 
 
 # Player
-https://youtu.be/8agb6x5RpOI?t=1258
 - rename H, Grid to Stage
 - H; create empty; name Player
     - Position -6 5 0
@@ -390,7 +389,6 @@ public Rigidbody2D rigidbody {get; private set;}
 - test, we are moving around ok
 
 # Animate Sprites
-https://youtu.be/8agb6x5RpOI?t=2453
 - A, Scripts; create Mono; name AnimatedSpriteRenderer
 - open AnimatedSpriteRenderer
 - well. sorta. Visual Studio decided to update
@@ -1171,7 +1169,6 @@ namespace BomberMan
 - <img src="057-Unity_GamePlay_ver1.gif" width="500">
 
 # Death
-https://youtu.be/8agb6x5RpOI?t=7392
 - in MovementController
 - we want on trigger (like if you hit the flame)
 - add SF
@@ -1289,7 +1286,6 @@ https://youtu.be/8agb6x5RpOI?t=7392
 - Play is local only, though you could have more than one keyboard
 
 # Win
-https://youtu.be/8agb6x5RpOI?t=8079
 - A, Scripts; create Mono, name GameManager
 - I expect the author has his own ideas for this, but I have a pattern I use
 - now, the pattern has changed as of 6.6/6.7
